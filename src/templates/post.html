@@ -488,8 +488,8 @@
       th:insert="~{components/footer-nav-post/template :: body}"
     ></th:block>
     <script type="module">
-      import { initTOCs } from "@runtime/scripts/toc.ts";
       import { initHeadingAnchors } from "@runtime/scripts/heading-anchor.ts";
+      import { initTOCs } from "@runtime/scripts/toc.ts";
 
       document.addEventListener("DOMContentLoaded", function () {
         initTOCs("article > .content", ["#toc-desktop", "#toc-tablet", "#toc-footer"]);
