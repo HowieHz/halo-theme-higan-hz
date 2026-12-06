@@ -65,6 +65,15 @@ export default {
     // 关闭类选择器命名规则
     "selector-class-pattern": null,
 
+    // 废弃选择器规则
+    // 以下标签用于兼容旧式 HTML，主题有意为其重置字体，故放行
+    "selector-no-deprecated": [
+      true,
+      {
+        ignoreSelectors: ["tt", "xmp", "plaintext", "listing"],
+      },
+    ],
+
     // 值关键字大小写规则
     "value-keyword-case": [
       "lower", // 关键字要求小写
@@ -79,7 +88,6 @@ export default {
     "no-empty-source": null, // 允许空文件
     "max-nesting-depth": 99, // 限制嵌套深度
     "color-hex-length": "short", // 使用短十六进制颜色代码
-    "declaration-block-single-line-max-declarations": 1, // 单行最多声明数
     "unit-allowed-list": ["px", "em", "rem", "%", "s", "vh", "vw", "deg", "fr", "vmax", "vmin", "ms", "ch"], // 允许的单位
   },
 };

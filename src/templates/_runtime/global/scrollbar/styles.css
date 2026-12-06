@@ -43,10 +43,11 @@
   &::-webkit-scrollbar-thumb {
     background: var(--scrollbar-thumb-color);
     border-radius: 10px;
+  }
 
-    &:hover {
-      background: var(--scrollbar-thumb-hover-color);
-    }
+  /* 滚动条上的滚动滑块，鼠标悬停时 */
+  &::-webkit-scrollbar-thumb:hover {
+    background: var(--scrollbar-thumb-hover-color);
   }
 
   /* 滚动条轨道 */
