@@ -29,7 +29,7 @@ jobs:
         run: pnpm run migrate:oxlint
 
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # https://github.com/peter-evans/create-pull-request/releases/tag/v8.1.3
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # https://github.com/peter-evans/create-pull-request/releases/tag/v8.1.4
         with:
           token: ${{ secrets.PR_WORKFLOW_TOKEN }}
           # Use a PAT instead of GITHUB_TOKEN so the created PR can trigger other workflows
