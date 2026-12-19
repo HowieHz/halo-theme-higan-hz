@@ -258,7 +258,7 @@ jobs:
 
       - name: Create PR with data files
         if: github.event_name == 'release' || (github.event_name == 'repository_dispatch' && github.event.action == 'stable_release_published' && github.event.client_payload.create_pr == true) || github.event.inputs.create_pr == 'true'
-        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # https://github.com/peter-evans/create-pull-request/releases/tag/v8.1.3
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # https://github.com/peter-evans/create-pull-request/releases/tag/v8.1.4
         with:
           token: ${{ secrets.PR_WORKFLOW_TOKEN }}
           base: main # Use 'main' as the base branch; that's sufficient for the current update flow
